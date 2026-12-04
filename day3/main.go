@@ -259,17 +259,17 @@ func part2(data string) int {
 					continue
 				}
 
-				dr := i - top_left.row
-				dc := j - top_left.col
+				diff_row := i - top_left.row
+				diff_col := j - top_left.col
 
 				// C
-				_, contains = mp[Point{top_left.row - dc, top_left.col + dr}]
+				_, contains = mp[Point{top_left.row - diff_row, top_left.col + diff_col}]
 				if !contains {
 					continue
 				}
 
 				// D
-				_, contains = mp[Point{i - dc, j + dr}]
+				_, contains = mp[Point{i - diff_row, j + diff_col}]
 				if !contains {
 					continue
 				}
