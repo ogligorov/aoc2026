@@ -25,7 +25,7 @@ fn calculate_distance_first(mp: &HashMap<char, i32>, input_vals: Vec<char>) -> i
     return res;
 }
 
-fn calculate_difference_second(mp: &HashMap<char, i32>, input_vals: Vec<char>) -> i32 {
+fn calculate_distance_second(mp: &HashMap<char, i32>, input_vals: Vec<char>) -> i32 {
     let mut starting_point: char = 'r';
     let mut res: i32 = 0;
 
@@ -59,6 +59,6 @@ fn main() {
     ]);
 
     let res = calculate_distance_first(&mp, input.clone());
-    let res = calculate_difference_second(&mp, input);
+    let res = calculate_distance_second(&mp, input);
     println!("Res: {res}");
 }
